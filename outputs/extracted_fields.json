@@ -1,0 +1,110 @@
+{
+  "california_dl.png": {
+    "full_name": "Jason Carlson",
+    "date_of_birth": "2000-03-21",
+    "pan_number": "",
+    "aadhaar_number": "",
+    "address": "",
+    "email": "",
+    "mobile": "",
+    "document_type": "Driver License",
+    "account_type": "Unknown",
+    "kyc_status": "Unverified"
+  },
+  "passport.png": {
+    "full_name": "Jason Carlson",
+    "date_of_birth": "Missing",
+    "pan_number": "Missing",
+    "aadhaar_number": "Missing",
+    "address": "Missing",
+    "email": "Missing",
+    "mobile": "Missing",
+    "document_type": "Passport",
+    "account_type": "Unknown",
+    "kyc_status": "Unverified"
+  },
+  "pay_stub.png": {
+    "full_name": "Jason Carlson",
+    "date_of_birth": "",
+    "pan_number": "",
+    "aadhaar_number": "",
+    "address": "757 Emily Flat, East Patriciaton, MD 78838",
+    "email": "",
+    "mobile": "",
+    "document_type": "",
+    "account_type": "Unknown",
+    "kyc_status": "Missing"
+  },
+  "WhatsApp Image 2025-07-21 at 14.31.55_c060448f.jpg": {
+    "full_name": "Ayaan Bedi",
+    "date_of_birth": "2002-06-25",
+    "pan_number": "",
+    "aadhaar_number": "",
+    "address": "Yamuna Nagar, Haryana",
+    "email": "",
+    "mobile": "",
+    "document_type": "Passport",
+    "account_type": "Unknown",
+    "kyc_status": "Unverified"
+  },
+  "WhatsApp Image 2025-07-21 at 14.31.55_f7d0680f.jpg": {
+    "full_name": "Ayaan Bedi",
+    "date_of_birth": "2002-06-25",
+    "pan_number": "",
+    "aadhaar_number": "",
+    "address": "Yamuna Nagar, Haryana",
+    "email": "",
+    "mobile": "",
+    "document_type": "Passport",
+    "account_type": "Unknown",
+    "kyc_status": "Unverified"
+  },
+  "WhatsApp Image 2025-07-21 at 14.32.06_dbc066e8.jpg": {
+    "full_name": "Ayaan Bedi",
+    "date_of_birth": "2002-06-25",
+    "pan_number": "",
+    "aadhaar_number": "814575069271",
+    "address": "S/O: Rahul Bedi, 18, Kasturba Nagar, Nirman Nagar, Ajmer Road, Jaipur, Shyam Nagar, Rajasthan, 302019",
+    "email": "",
+    "mobile": "",
+    "document_type": "Aadhaar Card",
+    "account_type": "Unknown",
+    "kyc_status": "Verified"
+  },
+  "WhatsApp Image 2025-07-21 at 14.32.06_f04bb9b4.jpg": {
+    "full_name": "Ayaan Bedi",
+    "date_of_birth": "2002-06-25",
+    "pan_number": "",
+    "aadhaar_number": "814575069271",
+    "address": "S/O: Rahul Bedi, 18, Kasturba Nagar, Nirman Nagar, Ajmer Road, Jaipur, Shyam Nagar, Rajasthan, 302019",
+    "email": "",
+    "mobile": "",
+    "document_type": "Aadhaar Card",
+    "account_type": "Unknown",
+    "kyc_status": "Verified"
+  },
+  "WhatsApp Image 2025-07-21 at 14.33.19_111eb2b6.jpg": {
+    "full_name": "Ayaan Bedi",
+    "date_of_birth": "2002-06-25",
+    "pan_number": "GZDPB0498B",
+    "aadhaar_number": "",
+    "address": "",
+    "email": "",
+    "mobile": "",
+    "document_type": "PAN Card",
+    "account_type": "Unknown",
+    "kyc_status": "Unverified"
+  },
+  "WhatsApp Image 2025-07-21 at 14.33.19_a94caebc.jpg": {
+    "full_name": "Ayaan Bedi",
+    "date_of_birth": "2002-06-25",
+    "pan_number": "GZDPB0498B",
+    "aadhaar_number": "",
+    "address": "",
+    "email": "",
+    "mobile": "",
+    "document_type": "PAN Card",
+    "account_type": "Unknown",
+    "kyc_status": "Unverified"
+  }
+}
